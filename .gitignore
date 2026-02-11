@@ -1,0 +1,19 @@
+# 测试相关
+tests/
+test/
+__tests__/
+*.test.*
+*.spec.*
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# 虚拟环境相关
+.venv/
+venv/
+env/
+.virtualenv/
+
+# Trae IDE 相关
+.trae/
